@@ -1,0 +1,33 @@
+PEBBLEPATH V1.0 – PREMIÈRE VERSION BÊTA
+==============================================
+
+L'ESSENTIEL
+1. AUJOURD'HUI : une seule séance courte préparée chaque jour (5 à 60 min, réglable de
+   5 en 5), avec « Plus court » et « Plus tard ». Rien à rattraper après un jour manqué.
+2. PLAN : rétroplanning recalculé chaque jour jusqu'aux examens.
+3. PLUSIEURS EXAMENS : Réglages > Mes examens. Chaque examen peut être lié à des
+   matières ; le plan équilibre les matières selon l'examen le plus proche.
+   Mon plan > « Équilibre entre matières ».
+4. RÉPÉTITION ESPACÉE : flashcards et QCM reviennent au bon moment (algorithme FSRS).
+5. SENTIER DE GALETS : une pierre posée par séance, sans série ni note.
+6. JUSTE 5 MINUTES : une mini-séance en un geste, n'importe quel jour.
+7. MODE VEILLE D'EXAMEN : la veille, relecture légère des fiches et quelques rappels,
+   rien de nouveau. Activable à la main : Aujourd'hui > Voir le détail.
+8. BILAN DU DIMANCHE : 2 minutes pour regarder sa semaine et préparer la suivante.
+
+COURS
+9. IMPORT : texte, PDF (même scanné) ou photos des pages. Lecture des photos sur
+   l'appareil, sans internet, avec un indicateur de fiabilité.
+10. SANS CLÉ, GRATUIT : l'app prépare une demande à coller dans Claude, puis on colle
+    sa réponse.
+11. CARTES MENTALES : Mes cours > Carte mentale, avec un mode « À compléter ».
+12. MÉTHODES ET EXERCICES TYPES : Mes cours > Méthodes (équation, variations, problème,
+    dissertation, commentaire, document d'histoire, exercice de physique, document
+    scientifique, expression écrite). On remet les étapes dans l'ordre.
+
+CONFORT
+13. Français et anglais (Réglages > Langue).
+14. Mise en route facultative avant la séance (respiration, préparation, citation).
+15. Thème clair et sombre automatique.
+16. Sauvegarde et restauration des données (Réglages > Mes données).
+17. Fonctionne hors ligne après la première ouverture.

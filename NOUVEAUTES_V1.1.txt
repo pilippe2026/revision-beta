@@ -1,0 +1,28 @@
+PEBBLEPATH V1.1 – 8 NOUVEAUTÉS
+Base : PEBBLEPATH V1.0.
+
+1. SENTIER VIVANT
+   Le sentier de galets change doucement avec l'heure (aube, journée, soir, nuit)
+   et la saison (pétales, été, feuilles, neige).
+2. LA PIERRE SE POSE
+   À la fin d'une séance, une pierre se pose sur l'eau ; sur l'accueil, la pierre du
+   jour se pose une fois. Animations très discrètes (Réglages > Réduire les animations).
+3. MODE CONCENTRATION
+   Pendant la séance, « Concentration » masque tout sauf la carte en cours et ses
+   réponses. « Tout afficher » pour revenir.
+4. UTILISABLE D'UNE MAIN
+   Pendant la séance, les boutons de réponse sont en bas de l'écran, à portée de pouce.
+5. GLISSER POUR RÉPONDRE
+   On touche la carte pour la retourner, puis on la glisse : à gauche « Pas encore »,
+   à droite « Je savais ». Les boutons restent disponibles.
+6. RACCOURCIS DE L'ICÔNE
+   Sur Android et sur ordinateur (app installée), un appui long ou un clic droit sur
+   l'icône propose « Séance du jour » et « Juste 5 minutes ».
+7. PASTILLE SUR L'ICÔNE (à la place d'un widget)
+   Réglages > Icône de l'app : une pastille quand la séance du jour attend.
+   Un vrai widget d'écran d'accueil n'est pas possible pour une application web ;
+   il viendra avec une future version App Store.
+8. LECTURE ET CONFORT
+   Réglages > Lecture et confort : taille du texte (normale, grande, très grande),
+   police très lisible (utile en cas de dyslexie), contraste renforcé, moins
+   d'animations.

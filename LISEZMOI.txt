@@ -1,0 +1,42 @@
+PEBBLEPATH V1.1 – Un petit pas par jour, sans pression.
+=============================================================
+
+Pebblepath aide les lycéens et les étudiants à réviser régulièrement, en séances
+courtes, avec un plan qui s'adapte jusqu'aux examens.
+
+CE DOSSIER EST L'APPLICATION COMPLÈTE
+Rien à installer, aucune commande à taper. Trois façons de l'ouvrir :
+
+1. EN LIGNE (recommandé, pour iPhone, iPad, Mac, PC et bêta-testeurs)
+   Dépose ce dossier une fois sur un hébergement gratuit (GitHub Pages ou Netlify),
+   puis partage l'adresse. Tout est expliqué dans INSTALLER_SUR_IPHONE_IPAD_MAC.txt.
+
+2. SUR UN MAC, SANS INTERNET
+   Double-clique sur « Lancer_Pebblepath.command ».
+   La première fois, macOS peut refuser : clic droit sur le fichier > Ouvrir > Ouvrir.
+   Laisse la fenêtre du Terminal ouverte pendant que tu utilises l'app.
+
+3. SUR UN PC WINDOWS, SANS INTERNET
+   Double-clique sur « Lancer_Pebblepath.bat ».
+   Laisse la fenêtre ouverte pendant que tu utilises l'app.
+
+(Ouvrir directement index.html dans le navigateur ne fonctionne pas : il faut passer
+par l'une de ces trois façons.)
+
+TES DONNÉES
+Tes cours et ta progression restent uniquement sur l'appareil utilisé, dans le
+navigateur. Rien n'est envoyé à un serveur.
+Pour passer d'un appareil à l'autre : Réglages > Mes données > « Enregistrer une
+sauvegarde », puis sur l'autre appareil « Ouvrir une sauvegarde… ».
+
+AJOUTER UN COURS (gratuit, sans clé)
+Mes cours > Ajouter un cours : colle le texte, choisis un PDF ou prends des photos.
+L'app prépare une demande à copier dans une conversation avec Claude (claude.ai),
+puis tu colles sa réponse : les fiches, questions et cartes mentales sont créées.
+La lecture des photos se fait sur l'appareil, sans internet.
+
+LANGUE
+Français ou anglais : Réglages > Langue.
+
+NOUVEAUTÉS
+Voir NOUVEAUTES_V1.1.txt (et les fichiers NOUVEAUTES des versions précédentes).
