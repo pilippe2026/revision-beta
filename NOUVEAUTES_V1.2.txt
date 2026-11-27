@@ -1,0 +1,31 @@
+PEBBLEPATH V1.2 – LES MODULES DU CAHIER DES CHARGES
+Base : PEBBLEPATH V1.1.
+
+1. S'ÉVALUER : EXERCICES TYPE ÉVALUATION CORRIGÉS
+   Mes cours > S'évaluer. Calculs et réponses rédigées, avec indices progressifs.
+   La correction dit si c'est juste, où se trouve l'erreur (étape précise), sa nature
+   (calcul, méthode, lecture de l'énoncé, justification, rédaction, notion), pourquoi,
+   rappelle le cours, propose une correction étape par étape, un conseil de méthode
+   et un exercice proche. Sans note.
+   Les calculs sont vérifiés par le moteur de calcul de l'app (pas par l'IA).
+   Une réponse peut être tapée, dictée ou prise en photo (copie manuscrite).
+   En séance : un exercice au plus, quand la séance dure 15 minutes ou plus et que
+   la notion est « En route ». Après une erreur, la notion revient le lendemain.
+   Le cours d'exemple contient deux exercices. Les cours importés en ont si le
+   texte généré par Claude les contient (le modèle de demande a été mis à jour).
+2. ESPACE PARENT
+   Réglages > Espace parent. Seulement si l'élève coche la case : un lien (ou un QR
+   code) montre au parent la régularité de la semaine (jours, séances, minutes).
+   Jamais les erreurs ni le détail des cours. Aucune donnée n'est envoyée à un serveur :
+   le résumé voyage dans le lien.
+3. MON OFFRE
+   Réglages > Mon offre. Version gratuite et abonnement (famille ou étudiant, au mois
+   ou à l'année), sans publicité. Pendant la bêta tout est offert et AUCUN paiement
+   n'est demandé : le bouton « Me prévenir au lancement » note seulement l'intérêt.
+4. APRÈS LE COURS
+   Mes cours > Après le cours. En 2 minutes : 3 points clés et 1 question, à taper ou
+   à dicter. Ils reviennent dans la séance suivante.
+5. MICRO-LEÇONS DE MÉTHODE
+   Mon plan > Micro-leçons de méthode. Sept astuces d'une minute pour s'organiser.
+6. BANDEAU ET LOGO
+   Un bandeau doux avec le logo en haut de chaque écran.
