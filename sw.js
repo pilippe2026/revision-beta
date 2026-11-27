@@ -3,7 +3,7 @@
 // Le numéro de version est inscrit par scripts/package.mjs.
 const CACHE = 'pebblepath-1.1.0'
 // Fichiers de l'app gardés dès l'installation (la lecture des photos est gardée à la première utilisation).
-const PRECACHE = ["./","./apple-touch-icon.png","./favicon.svg","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./manifest.webmanifest","./assets/index-Bqu0L-C1.js","./assets/index-CJxQNtZM.css","./assets/ocr-4EcpMK8d.js","./assets/pdf-BkF4uCah.js","./assets/pdf.worker.min-CIqJB0yW.mjs"]
+const PRECACHE = ["./","./apple-touch-icon.png","./favicon.svg","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./manifest.webmanifest","./assets/index-BxR9XDic.css","./assets/index-DQkpcJJs.js","./assets/ocr-B44qzaNS.js","./assets/pdf-BkF4uCah.js","./assets/pdf.worker.min-CIqJB0yW.mjs"]
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)))
