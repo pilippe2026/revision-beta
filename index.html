@@ -15,10 +15,30 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <title>Pebblepath</title>
-    <script type="module" crossorigin src="./assets/index-C19QZIML.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D8wlKWo1.css">
+    <script type="module" crossorigin src="./assets/index-Bb2wkqws.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dgh0w9vp.css">
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      // Filet de sécurité : si l'app ne démarre pas, on propose de réessayer au lieu d'une page vide.
+      setTimeout(function () {
+        var r = document.getElementById('root');
+        if (!r || r.children.length) return;
+        r.innerHTML = '<main style="max-width:420px;margin:15vh auto;padding:1rem;text-align:center;font-family:system-ui,sans-serif;color:#2f3a44">' +
+          '<p style="font-size:1.2rem;font-weight:700">Pebblepath ne s’est pas ouvert</p>' +
+          '<p>Tes cours sont bien gardés.</p>' +
+          '<p><button id="pp-retry" style="padding:.8rem 1.4rem;border-radius:999px;border:0;background:#4f7189;color:#fff;font-weight:700">Réparer et réessayer</button></p></main>';
+        document.getElementById('pp-retry').onclick = function () {
+          var done = function () { location.reload(); };
+          try {
+            var jobs = [];
+            if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) jobs.push(navigator.serviceWorker.getRegistrations().then(function (l) { return Promise.all(l.map(function (x) { return x.unregister(); })); }));
+            if (window.caches) jobs.push(caches.keys().then(function (k) { return Promise.all(k.map(function (x) { return caches.delete(x); })); }));
+            Promise.all(jobs).then(done, done);
+          } catch (e) { done(); }
+        };
+      }, 8000);
+    </script>
   </body>
 </html>
