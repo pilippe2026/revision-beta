@@ -1,9 +1,9 @@
 // Pebblepath : fonctionnement hors ligne.
 // Réseau d'abord (les mises à jour arrivent tout de suite), copie locale si pas de réseau.
 // Le numéro de version est inscrit par scripts/package.mjs.
-const CACHE = 'pebblepath-1.2.0'
+const CACHE = 'pebblepath-1.2.0-202611281157'
 // Fichiers de l'app gardés dès l'installation (la lecture des photos est gardée à la première utilisation).
-const PRECACHE = ["./","./apple-touch-icon.png","./favicon.svg","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./manifest.webmanifest","./assets/index-DIKuX26z.css","./assets/index-DUZwDE6E.js","./assets/ocr-DcMoDOSz.js","./assets/pdf-BkF4uCah.js","./assets/pdf.worker.min-CIqJB0yW.mjs"]
+const PRECACHE = ["./","./apple-touch-icon.png","./favicon.svg","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./manifest.webmanifest","./assets/index-BNnmgNrX.js","./assets/index-M80t7zIC.css","./assets/ocr-Bub3fuNG.js","./assets/pdf-BkF4uCah.js","./assets/pdf.worker.min-CIqJB0yW.mjs"]
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)))
@@ -18,8 +18,10 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url)
   if (e.request.method !== 'GET' || url.origin !== location.origin) return
+  // La page elle-même est toujours redemandée au serveur (jamais une copie ancienne du navigateur).
+  const fresh = e.request.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('.html') || url.pathname.endsWith('.webmanifest')
   e.respondWith(
-    fetch(e.request)
+    fetch(e.request, fresh ? { cache: 'no-store' } : undefined)
       .then((res) => {
         if (res.ok) {
           const copy = res.clone()
