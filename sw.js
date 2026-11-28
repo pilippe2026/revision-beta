@@ -1,9 +1,9 @@
 // Pebblepath : fonctionnement hors ligne.
 // Réseau d'abord (les mises à jour arrivent tout de suite), copie locale si pas de réseau.
 // Le numéro de version est inscrit par scripts/package.mjs.
-const CACHE = 'pebblepath-1.2.0-202611281419'
+const CACHE = 'pebblepath-1.2.0-202611281515'
 // Fichiers de l'app gardés dès l'installation (la lecture des photos est gardée à la première utilisation).
-const PRECACHE = ["./","./apple-touch-icon.png","./favicon.svg","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./manifest.webmanifest","./assets/index-DGhMy-M9.js","./assets/index-c_oyBqUQ.css","./assets/ocr-hlxI6yWm.js","./assets/pdf-BkF4uCah.js","./assets/pdf.worker.min-CIqJB0yW.mjs"]
+const PRECACHE = ["./","./apple-touch-icon.png","./favicon.svg","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./manifest.webmanifest","./assets/index-BvXFljm2.css","./assets/index-FagJwd1F.js","./assets/ocr-D1InLmla.js","./assets/pdf-BkF4uCah.js","./assets/pdf.worker.min-CIqJB0yW.mjs"]
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)))
