@@ -1,0 +1,16 @@
+PEBBLEPATH V1.5 – UN SEUL GALET POUR TOUT
+Base : PEBBLEPATH V1.4.
+
+1. LE GALET PIEUVRE
+   Dans Mes cours, un seul galet. Touche-le : « Que veux-tu faire ? » et les choix
+   sortent comme des bras : Réviser mes cours, Exercices, Faire corriger une copie,
+   Ajouter un examen, Ajouter un cours. Les gros boutons ont disparu.
+2. UN CHOIX À LA FOIS
+   Chaque choix rentre dans le galet (« Lycée · Maths ») et les choix suivants sortent
+   aussitôt : matière, thème, type… jusqu'à ce que tes contenus apparaissent.
+3. REVENIR EN ARRIÈRE
+   « ‹ » à côté du galet revient d'un pas. Une fois tout choisi, toucher le galet
+   repart du début. Une étape à une seule possibilité est passée toute seule.
+4. EXERCICES
+   Le même galet : ton niveau est déjà rempli, touche-le pour choisir la matière.
+5. Visite guidée et aide « ? » mises à jour.

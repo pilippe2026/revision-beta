@@ -4,7 +4,7 @@ cd "$(dirname "$0")"
 PORT=8788
 URL="http://localhost:$PORT/"
 echo ""
-echo "  Pebblepath V1.4 : un petit pas par jour, sans pression."
+echo "  Pebblepath V1.5 : un petit pas par jour, sans pression."
 echo "  Adresse : $URL"
 echo "  Laisse cette fenêtre ouverte. Ferme-la pour arrêter Pebblepath."
 echo ""
