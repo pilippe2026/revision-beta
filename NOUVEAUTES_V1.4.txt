@@ -1,0 +1,14 @@
+PEBBLEPATH V1.4 – CHOISIR PAS À PAS
+Base : PEBBLEPATH V1.3.
+
+1. UN SEUL GALET À LA FOIS
+   Dans Mes cours et dans Exercices, un seul galet pose sa question
+   (« Quelle matière ? ») et ses choix sont juste en dessous : un toucher,
+   et le galet suivant prend sa place.
+2. REVENIR EN ARRIÈRE
+   Tes choix restent en haut, en petit (« Lycée › Maths › Chapitre · Tous ») :
+   touche-en un pour revenir à cette étape.
+3. MOINS DE TOUCHERS
+   Une étape qui n'a qu'une seule possibilité est passée toute seule.
+   Dans Exercices, ton niveau vient de tes réglages et tes derniers choix sont gardés.
+4. Visite guidée et aide « ? » mises à jour.
