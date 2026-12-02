@@ -1,0 +1,16 @@
+PEBBLEPATH V1.3 – LA BIBLIOTHÈQUE D'EXERCICES
+Base : PEBBLEPATH V1.2.
+
+1. EXERCICES
+   Mes cours > galet « Exercices ». Choisis en galets le niveau, la matière, le chapitre,
+   le type et la difficulté, puis « Commencer 5 exercices ».
+   11 types : QCM, choix multiples, vrai ou faux, texte à trous, associer, remettre en
+   ordre, calcul, réponse libre, compréhension de texte, analyse de document, flashcard.
+   Correction immédiate et explication après chaque réponse. Formules mathématiques.
+2. MON PARCOURS
+   Tes séries et ta progression par chapitre (« 4 sur 5 trouvées »), sans note.
+   « Refaire ceux à revoir » reprend les exercices pas encore trouvés.
+3. CRÉER DES EXERCICES AVEC L'IA
+   Avec ta clé Gemini : 5 exercices sur le chapitre de ton choix, marqués
+   « créés par l'IA ». La source et la licence de chaque exercice sont affichées.
+4. Pour commencer, 28 exercices d'exemple dans plusieurs matières.
