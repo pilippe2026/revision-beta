@@ -1,47 +1,8 @@
-PEBBLEPATH V1.6.1 — PARCOURS D’APPRENTISSAGE CONNECTÉ À GEMINI
+PEBBLEPATH V1.6.2 — ICÔNE GALETS ET GESTION DES EXERCICES IA
 
-Cette version ajoute quatre espaces complémentaires, sans modifier les données de révision existantes.
+- Nouvelle icône Pebblepath adaptée à partir de la photo de galets fournie (favicon, icônes PWA, écran d’accueil).
+- Avant de générer des exercices, Pebblepath repère certains mots-clés mathématiques dans le chapitre. Si la matière sélectionnée est différente, une confirmation propose de les enregistrer en Mathématiques.
+- Nouveau module « E · Exercices IA » dans Mon parcours : déplacer un exercice IA vers une autre matière sans perdre son contenu, ou le supprimer après confirmation.
+- Les exercices et leur correction sont conservés lors d’un déplacement.
 
-A — Tableau de bord
-- Temps total de révision et temps de la semaine à partir des séances terminées.
-- Nombre de cours et de notions importés, matières représentées et prochaines échéances.
-- Indicateur de notions maîtrisées uniquement si le statut existe dans les données.
-
-B — Diagnostic des difficultés
-- Récupération des erreurs structurées déjà présentes dans les copies corrigées.
-- Carnet manuel de difficultés : matière, notion, type d’erreur et prochaine action.
-- Les erreurs ne sont pas inventées lorsque les données d’une copie sont absentes.
-
-C — Préparation aux examens
-- Calendrier personnel des épreuves et chapitres à préparer.
-- Rétroplanning indicatif.
-- Simulation chronométrée avec sujet saisi/importé par l’élève et zone de réponse.
-
-D — Assistant pédagogique connecté à Gemini
-- Le module réutilise automatiquement le moteur Gemini, la clé et le modèle déjà configurés dans Pebblepath.
-- Conversation contextualisée par les cours importés, les difficultés enregistrées et les examens à venir.
-- Les échanges sont envoyés à Google Gemini ; ne pas saisir de données personnelles sensibles.
-
-Connexion IA partagée pour A, B, C et D
-- A : recommandations personnalisées calculées à partir des séances, notions, cours et échéances réellement enregistrés.
-- B : analyse IA des difficultés saisies et des erreurs structurées conservées dans les copies corrigées.
-- C : génération de sujets blancs et de rétroplannings à partir des cours et des lacunes repérées.
-- D : tuteur conversationnel qui conserve le contexte récent de la conversation.
-- Une seule configuration Gemini est utilisée : Réglages → Assistant IA. Si aucune clé n’est configurée, l’application indique qu’il faut activer Gemini une fois dans les réglages. Aucun secret API n’est intégré au code source.
-
-Limites et transparence IA
-- L’IA nécessite une clé Gemini valide déjà configurée dans Pebblepath et une connexion Internet ; il est impossible d’activer un accès payant ou de fournir une clé secrète automatiquement depuis le paquet distribué.
-- Les réponses générées peuvent contenir des erreurs : l’élève doit vérifier les sujets et corrections avec son cours.
-- Les appels utilisent la même configuration et les mêmes quotas que les fonctions IA existantes de Pebblepath.
-
-Données et compatibilité
-- Données complémentaires stockées dans localStorage sous pebblepath:plus:v1.
-- Les données originales sous pas-a-pas:v1 et l’historique des copies restent inchangés.
-- Les nouveaux fichiers sont inclus dans le précache PWA.
-- Le nettoyage du service worker est limité aux caches Pebblepath.
-
-Limites connues
-- Le tableau de bord utilise les séances réellement terminées ; il ne reconstitue pas le temps passé avant l’installation de cette version.
-- Le diagnostic automatique réutilise les erreurs structurées déjà enregistrées par la fonction de correction des copies. Les exercices ordinaires ne sont pas encore reliés à un moteur central d’analyse des erreurs.
-- La simulation chronométrée est un outil d’entraînement et d’auto-évaluation, pas une notation automatique.
-- L’assistant est une recherche locale augmentée de conseils de méthode, pas un modèle génératif.
+La détection par mots-clés est une aide et non une classification parfaite : vérifie toujours la matière proposée.
