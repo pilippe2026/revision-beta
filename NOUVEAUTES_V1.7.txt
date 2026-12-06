@@ -1,0 +1,16 @@
+PEBBLEPATH V1.7 – EXERCICES PLUS SIMPLES, CERISIER PLUS CHALEUREUX
+Base : PEBBLEPATH V1.6.
+
+1. PAGE EXERCICES ALLÉGÉE
+   Ton galet de choix, puis un grand galet sable « Commencer ». En dessous,
+   de petits galets : « À revoir », « Mon parcours », « Créer avec l'IA ».
+   Un seul panneau s'ouvre à la fois.
+2. CARTES « POURQUOI ? »
+   Les cours créés par l'IA ont au moins une carte « Pourquoi… ? » ou
+   « Comment… ? » par notion : expliquer le lien entre les idées aide à retenir.
+3. TON FORMAT PRÉFÉRÉ, ET TOUJOURS UN PEU DE MÉMOIRE
+   Le format que tu préfères passe en premier, et chaque séance garde au moins
+   une carte à retrouver de mémoire.
+4. THÈME CERISIER SANS GRIS
+   Clair : crème rosée. Sombre : crépuscule prune rosé.
+5. Visite guidée et aide « ? » mises à jour.

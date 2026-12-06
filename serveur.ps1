@@ -9,7 +9,7 @@ $l = New-Object System.Net.HttpListener
 $l.Prefixes.Add($prefix)
 try { $l.Start() } catch { Write-Host "Port $port deja utilise : Pebblepath est probablement deja ouvert." -ForegroundColor Yellow; Start-Process $prefix; exit }
 Write-Host ""
-Write-Host "  Pebblepath V1.6 - Un petit pas par jour, sans pression." -ForegroundColor Cyan
+Write-Host "  Pebblepath V1.7 - Un petit pas par jour, sans pression." -ForegroundColor Cyan
 Write-Host "  Adresse : $prefix"
 Write-Host "  Laisse cette fenetre ouverte (reduis-la). Ferme-la pour arreter Pebblepath."
 Start-Process $prefix
