@@ -1,8 +1,21 @@
-PEBBLEPATH V1.6.2 — ICÔNE GALETS ET GESTION DES EXERCICES IA
+PEBBLEPATH V1.6 – RÉVISER COMME LE CONSEILLE LA RECHERCHE
+Base : PEBBLEPATH V1.5. Inspirée d'une revue de littérature sur l'apprentissage et la mémoire.
 
-- Nouvelle icône Pebblepath adaptée à partir de la photo de galets fournie (favicon, icônes PWA, écran d’accueil).
-- Avant de générer des exercices, Pebblepath repère certains mots-clés mathématiques dans le chapitre. Si la matière sélectionnée est différente, une confirmation propose de les enregistrer en Mathématiques.
-- Nouveau module « E · Exercices IA » dans Mon parcours : déplacer un exercice IA vers une autre matière sans perdre son contenu, ou le supprimer après confirmation.
-- Les exercices et leur correction sont conservés lors d’un déplacement.
-
-La détection par mots-clés est une aide et non une classification parfaite : vérifie toujours la matière proposée.
+1. CHERCHER AVANT DE VOIR
+   Sur une carte, « Voir la réponse » arrive après 3 secondes : le temps de chercher
+   dans ta tête. C'est cet effort qui fait retenir.
+2. LA VEILLE D'EXAMEN
+   Plus de simple relecture : essaie de retrouver les points clés, puis vérifie.
+3. UN RYTHME CALÉ SUR TES EXAMENS
+   Une carte ne revient jamais après l'examen qu'elle prépare : chaque notion
+   repasse dans les derniers jours.
+4. APRÈS LE COURS
+   Chacun de tes points clés devient une carte à retrouver.
+5. EXERCICES À REVOIR
+   Un exercice pas encore trouvé revient après 1 jour, puis 3, puis 7.
+6. MÉLANGER, MAIS PAS PARTOUT
+   En maths ou en physique, les notions déjà vues se mélangent pour mieux les
+   distinguer ; en langues, le vocabulaire reste groupé.
+7. CE QUE TU RETROUVES MAINTENANT
+   Le bilan compare à il y a quelques semaines : « 3 cartes sur 10, aujourd'hui 7 ».
+8. Visite guidée et aide « ? » mises à jour.
