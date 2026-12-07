@@ -1,4 +1,4 @@
-PEBBLEPATH V1.7 – Un petit pas par jour, sans pression.
+PEBBLEPATH V1.8 – Un petit pas par jour, sans pression.
 =============================================================
 
 Pebblepath aide les lycéens et les étudiants à réviser régulièrement, en séances
@@ -39,4 +39,4 @@ LANGUE
 Français ou anglais : Réglages > Langue.
 
 NOUVEAUTÉS
-Voir NOUVEAUTES_V1.7.txt (et les fichiers NOUVEAUTES des versions précédentes).
+Voir NOUVEAUTES_V1.8.txt (et les fichiers NOUVEAUTES des versions précédentes).

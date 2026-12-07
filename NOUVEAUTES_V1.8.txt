@@ -1,0 +1,28 @@
+PEBBLEPATH V1.8 – PLUS SIMPLE, PLUS CALME
+Base : PEBBLEPATH V1.7. Suite de l'analyse de fond du 07/12.
+
+1. AUJOURD'HUI : UN SEUL MESSAGE À LA FOIS
+   Sous la date, un seul message quand il y a quelque chose à décider
+   (séance manquée, surcharge, séance bonus, sauvegarde…). L'état du jour
+   (repos, veille, reprise) tient en une petite ligne. Le reste est dans le
+   détail de la carte séance.
+2. ACCUEIL EN 4 ÉTAPES
+   Niveau (et âge si besoin), échéance, rythme (moment + temps), premier cours.
+   Un toucher suffit pour commencer avec le cours d'exemple. Le thème reste
+   Cerisier, modifiable dans Réglages → Confort.
+3. TES DONNÉES PROTÉGÉES
+   L'app demande au navigateur de garder ses données, et une carte propose
+   une sauvegarde par semaine, en un toucher.
+4. MODE ESSENTIEL
+   Au début : la séance, tes cours, ton plan. S'entraîner, Après le cours,
+   la carte mentale, la correction de copies apparaissent quand ils deviennent
+   utiles, marqués « Nouveau ». Réglages → L'app → Toutes les fonctions.
+5. MES COURS : RÉVISER OU AJOUTER
+   Le galet pieuvre propose deux gestes ; « Ajouter » ouvre cours, examen,
+   copie, Après le cours.
+6. UNE SEULE PORTE D'AIDE
+   Le « ? » cherche dans l'aide et tes cours, puis transmet ta question à l'IA
+   si elle est activée.
+7. RÉGLAGES EN 3 RUBRIQUES
+   Mon rythme, Confort, L'app. Interrupteurs en forme de galet partout.
+8. Écrans vides plus doux, visite guidée et aide « ? » mises à jour.
